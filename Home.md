@@ -10,6 +10,7 @@ Welcome to the RedStormRising wiki!
 
 * Sling costs scaling up/down
 * Calling in tankers
+* Don't allow spawning a FOB within 15km(?) of an enemy base
 
 ## Won't do
 
