@@ -1,6 +1,6 @@
 How to set up a machine to build Lua C/C++ extensions:
 
- 1. Install visual studio 2019 community and c/c++ tools.
+ 1. Install [Visual Studio 2019 Community Edition](https://visualstudio.microsoft.com/downloads/) and select at least the C/C++ tools to be installed.
  1. Download lua from http://luarocks.github.io/luarocks/releases/luarocks-3.3.1-win32.zip (linked from https://github.com/luarocks/luarocks/wiki/installation-instructions-for-windows) and unzip somewhere
  1. Open developer command prompt and run `install.bat /NOADMIN /P C:\dev\lua /L`.
  1. Add `C:\dev\lua` and `C:\dev\lua\systree\bin` to path
