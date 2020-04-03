@@ -5,5 +5,5 @@ How to set up a machine to build Lua C/C++ extensions:
  1. Open developer command prompt and run `install.bat /L`.
  1. Add `C:\Program Files (x86)\LuaRocks` to system path
  1. Download sqlite3 "amalgamation" source from https://www.sqlite.org/download.html and extract to `C:\dev\sqlite3`
- 1. Create sqlite3.lib via instructions at https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp?view=vs-201 with `cl /c /EHsc -DSQLITE_ENABLE_RTREE=1 sqlite3.c` and `lib sqlite3.obj`
- 1. Install sqlite3 drivers for lua with `luarocks install luasql-sqlite3 SQLITE_INCDIR=C:\dev\sqlite3 SQLITE_DIR=C:\dev\sqlite3`
+ 1. Create sqlite3.lib via instructions at https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp?view=vs-201 with `cl /c /EHsc sqlite3.c` and `lib sqlite3.obj`
+ 1. Install sqlite3 drivers for lua with `luarocks install luasql-sqlite3 SQLITE_INCDIR=<path_to_sqlite> SQLITE_DIR=<path_to_sqlite>`
