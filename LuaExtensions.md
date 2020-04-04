@@ -12,7 +12,7 @@ How to set up a machine to build Lua C/C++ extensions:
 
 ## Lua install
 
-Via https://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/ unzip `` and `` into `C:\dev\lua`.  Add Luarocks from `luarocks-3.3.1-windows-64.zip` at http://luarocks.github.io/luarocks/releases/.
+Via https://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries/Dynamic/ unzip `` and `` into `C:\dev\lua`.  Add Luarocks from `luarocks-3.3.1-windows-64.zip` at http://luarocks.github.io/luarocks/releases/ and add `C:\dev\lua` to `%PATH%`.
 
 ## C/C++ toolchain
 
