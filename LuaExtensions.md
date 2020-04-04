@@ -13,3 +13,4 @@ How to set up a machine to build Lua C/C++ extensions:
 
 # Access SQLite from DCS
 
+Update LUA's cpath with `package.cpath = package.cpath .. [[;C:\dev\luarocks\lib\lua\5.1\?.dll]]`
