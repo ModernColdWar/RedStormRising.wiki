@@ -8,5 +8,8 @@ How to set up a machine to build Lua C/C++ extensions:
  1. Download sqlite3 "amalgamation" source from https://www.sqlite.org/download.html and extract to `C:\dev\sqlite3`
  1. Open a _Developer Command Prompt for VS 2019_ and run `VC\Auxiliary\Build\vcvarsall.bat x64` to set 64-bit compilation
  1. Create sqlite3.lib instructions at  with `cl /c /EHsc sqlite3.c` and `lib sqlite3.obj` ([instructions from here](https://docs.microsoft.com/en-us/cpp/build/walkthrough-creating-and-using-a-static-library-cpp?view=vs-201))
- 1. Install sqlite3 drivers for lua with `luarocks --lua-dir C:\dev\lua install lsqlite3 SQLITE_INCDIR=C:\dev\sqlite3 SQLITE_DIR=C:\dev\sqlite3`
+ 1. Create a new directory `C:\dev\luarocks`
+ 1. Install sqlite3 drivers for lua with `luarocks --lua-dir C:\dev\lua --tree C:\dev\luarocks install lsqlite3 SQLITE_DIR=C:\dev\sqlite3 SQLITE_INCDIR=C:\dev\sqlite3`
+
+# Access SQLite from DCS
 
