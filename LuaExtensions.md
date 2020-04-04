@@ -18,3 +18,15 @@ Via https://sourceforge.net/projects/luabinaries/files/5.1.5/Windows%20Libraries
 
 Install `Visual Studio Express 2012 for Windows Desktop` via https://my.visualstudio.com/Downloads/Featured
 
+## Rock compilation
+
+`luarocks --lua-dir C:\dev\lua install lsqlite3complete`
+
+## Loading from DCS
+
+```lua
+
+package.cpath = package.cpath .. [[]]
+require("lsqlite3complete")
+```
+
