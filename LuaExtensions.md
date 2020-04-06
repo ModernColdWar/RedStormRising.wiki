@@ -11,7 +11,3 @@ How to set up a machine to build Lua C/C++ extensions:
  1. Create a new directory `C:\dev\luarocks`
  1. Install sqlite3 drivers for lua with `luarocks --lua-dir C:\dev\lua --tree C:\dev\luarocks install lsqlite3 SQLITE_DIR=C:\dev\sqlite3 SQLITE_INCDIR=C:\dev\sqlite3`
  1. Install LFS for use outside DCS with `luarocks --lua-dir C:\dev\lua --tree C:\dev\luarocks install luafilesystem`
-
-# Access SQLite from DCS
-
-Update LUA's cpath with `package.cpath = package.cpath .. [[;C:\dev\luarocks\lib\lua\5.1\?.dll]]`
