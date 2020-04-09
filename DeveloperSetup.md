@@ -10,11 +10,9 @@ If you're planning on doing lots of infrastructure and core development on the p
 
 If you just want to get going quickly, then you can just install Lua and copy the precompiled DLLs into the right place:
 
- 1. Download [64-bit Lua 5.1.5](https://sourceforge.net/projects/luabinaries/files/5.1.5/Tools%20Executables/lua-5.1.5_Win64_bin.zip/download)  from [Sourceforge](https://sourceforge.net/projects/luabinaries/files/5.1.5/) as linked from the [LUA homepage](https://www.lua.org/download.html) and unzip it into a new directory `C:\dev\lua`.
- 1. Add `C:\dev\lua` to system path
+ 1. Install Lua as per the [installation page](LuaInstallation)
  1. Create a directory `C:\dev\luarocks\lib\lua\5.1`
- 1. Copy `lfs.dll` and `lsqlite3.dll` from the server into that directory.
-  * TODO: create a distribution ZIP of these and host it somewhere
+ 1. Copy `lfs.dll` and `lsqlite3.dll` from the same location on the server into that directory.
 
 # Initialise the database
 
